@@ -1,0 +1,13 @@
+{"level": "info", "message": "User 1023 logged in successfully", "timestamp": "2026-08-08T12:00:01Z"}
+{"level": "info", "message": "Fetching dashboard data for user 1023", "timestamp": "2026-08-08T12:00:02Z"}
+{"level": "error", "message": "Database timeout for user_id 4502", "timestamp": "2026-08-08T12:00:05Z"}
+{"level": "info", "message": "User 8819 logged in successfully", "timestamp": "2026-08-08T12:01:10Z"}
+
+{"level": "error", "message": "Payment gateway returned 502 for user_id 8819", "timestamp": "2026-08-08T12:01:12Z"}
+{"level": "info", "message": "Webhook sent to endpoint /v1/events", "timestamp": "2026-08-08T12:01:15Z"}
+{"level": "error", "message": "Database timeout for user_id 9912", "timestamp": "2026-08-08T12:01:22Z"}
+{"level": "warning", "message": "Slow query detected: Database timeout risk", "timestamp": "2026-08-08T12:01:40Z"}
+{"level": "info", "message": "Payment processed for user 8819", "timestamp": "2026-08-08T12:02:00Z"
+this line is not valid json at all
+{"level": "error", "message": "Database timeout for user_id 1104"}
+{"level": "error", "message": "Database timeout for user_id 7730", "timestamp": "2026-08-08T12:03:10Z"}
